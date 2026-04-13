@@ -1,6 +1,6 @@
 services:
   paperclip:
-    image: ghcr.io/paperclipai/paperclip:sha-9cfa37f
+    image: ghcr.io/paperclipai/paperclip:sha-d6b0678
     ports:
       - "${PAPERCLIP_PORT:-3100}:3100"
     environment:
