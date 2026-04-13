@@ -42,4 +42,4 @@ All Paperclip data (embedded database, uploaded assets, agent workspaces) is sto
 
 ## Image
 
-`ghcr.io/paperclipai/paperclip:sha-9cfa37f`
+`ghcr.io/paperclipai/paperclip:sha-d6b0678`
